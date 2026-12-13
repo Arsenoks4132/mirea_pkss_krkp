@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="356pt" viewBox="0 0 464 356">
+  <rect x="2.0" y="4" width="84" height="32" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="44.0" y="23.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="bold">Клиент</text>
+  <polyline points="44,36 44,350" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <rect x="117.0" y="4" width="96" height="32" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="165.0" y="23.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="bold">Сервер</text>
+  <polyline points="165,36 165,350" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <rect x="244.5" y="4" width="95" height="32" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="292.0" y="23.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="bold">Хранилище</text>
+  <polyline points="292,36 292,132" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="292,151 292,158" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="292,176 292,190" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="292,207 292,350" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <rect x="347.0" y="4" width="112" height="32" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="403.0" y="23.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="bold">Маршрутизатор</text>
+  <polyline points="403,36 403,350" stroke="#253d49" stroke-width="0.8" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="44,63 165,63" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="159.00,60.00 165,63 159.00,66.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="104.5" y="56.84" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Заявка, точка</text>
+  <polyline points="165,91 292,91" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="286.00,88.00 292,91 286.00,94.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="228.5" y="84.83" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Прочитать зоны</text>
+  <polyline points="292,118 165,118" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="171.00,121.00 165,118 171.00,115.00" stroke="#253d49" fill="none" stroke-width="1" stroke-linejoin="round" />
+  <text x="228.5" y="111.83" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Номер и зоны</text>
+  <rect x="122" y="131" width="328" height="94" rx="0" stroke="#253d49" stroke-width="0.9" fill="none" />
+  <polyline points="122,150 154,150 160,144 160,131" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <text x="139" y="144.24" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="middle" font-weight="bold">loop</text>
+  <text x="168" y="144.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="normal">[для каждой зоны, покрывающей точку]</text>
+  <polyline points="165,178 403,178" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="397.00,175.00 403,178 397.00,181.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="284.0" y="171.84" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Путь от базы до объекта</text>
+  <polyline points="403,209 165,209" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="171.00,212.00 165,209 171.00,206.00" stroke="#253d49" fill="none" stroke-width="1" stroke-linejoin="round" />
+  <text x="284.0" y="202.84" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Путь, нет пути или сбой</text>
+  <polyline points="165,239 208,239 208,259 165,259" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="171.00,262.00 165,259 171.00,256.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="215" y="251.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="normal">Выбрать итог</text>
+  <polyline points="165,282 292,282" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="286.00,279.00 292,282 286.00,285.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="228.5" y="275.83" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Записать расчёт</text>
+  <polyline points="292,308 165,308" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="171.00,311.00 165,308 171.00,305.00" stroke="#253d49" fill="none" stroke-width="1" stroke-linejoin="round" />
+  <text x="228.5" y="301.83" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Ключ расчёта</text>
+  <polyline points="165,336 44,336" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
+  <polyline points="50.00,339.00 44,336 50.00,333.00" stroke="#253d49" fill="none" stroke-width="1" stroke-linejoin="round" />
+  <text x="104.5" y="329.83" fill="#172831" font-family="Times New Roman" font-size="11.8" text-anchor="middle" font-weight="normal">Ключ, итог, варианты</text>
+</svg>

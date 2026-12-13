@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="210pt" viewBox="0 0 464 210">
+  <rect x="2" y="2" width="460" height="206" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <polyline points="2,185 462,185" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <text x="14" y="200.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="bold">Узел A−0</text>
+  <text x="450" y="200.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="end" font-weight="normal">Диспетчерская</text>
+  <rect x="148" y="61" width="171" height="67" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="233.5" y="91.31" fill="#172831" font-family="Times New Roman" font-size="13" text-anchor="middle" font-weight="bold">Подготовить решение</text>
+  <text x="233.5" y="106.13" fill="#172831" font-family="Times New Roman" font-size="13" text-anchor="middle" font-weight="bold">о выезде на объект</text>
+  <text x="309" y="121.58" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">0</text>
+  <text x="183" y="19.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Права доступа</text>
+  <polyline points="183,28 183,61" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="186.00,55.00 183,61 180.00,55.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="281" y="19.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Правила выбора</text>
+  <polyline points="281,28 281,61" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="284.00,55.00 281,61 278.00,55.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="185,159 185,128" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="182.00,134.00 185,128 188.00,134.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="185" y="175.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Персонал</text>
+  <polyline points="280,159 280,128" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="277.00,134.00 280,128 283.00,134.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="280" y="175.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Геосервис</text>
+  <polyline points="3,79 148,79" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="142.00,76.00 148,79 142.00,82.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="75" y="71.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Проект зон</text>
+  <polyline points="319,79 461,79" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="455.00,76.00 461,79 455.00,82.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="390" y="71.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Итог публикации</text>
+  <polyline points="3,116 148,116" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="142.00,113.00 148,116 142.00,119.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="75" y="108.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Заявка</text>
+  <polyline points="319,116 461,116" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="455.00,113.00 461,116 455.00,119.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="390" y="108.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Решение о выезде</text>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="199pt" viewBox="0 0 464 199">
+  <rect x="2" y="79" width="85" height="41" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="44.5" y="96.44" fill="#172831" font-family="Times New Roman" font-size="12.5" text-anchor="middle" font-weight="bold">Качество</text>
+  <text x="44.5" y="110.69" fill="#172831" font-family="Times New Roman" font-size="12.5" text-anchor="middle" font-weight="bold">сервиса</text>
+  <polyline points="87,99.5 99,99.5" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="99,23 99,176" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="99,23 111,23" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="111" y="5" width="109" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="165.5" y="26.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Корректность</text>
+  <polyline points="220,23 235,23" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="235" y="5" width="227" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="348.5" y="26.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">На общей границе учесть обе базы</text>
+  <polyline points="99,74 111,74" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="111" y="56" width="109" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="165.5" y="77.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Надёжность</text>
+  <polyline points="220,74 235,74" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="235" y="56" width="227" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="348.5" y="77.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">При сбое не выбирать базу</text>
+  <polyline points="99,125 111,125" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="111" y="107" width="109" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="165.5" y="128.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Защита</text>
+  <polyline points="220,125 235,125" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="235" y="107" width="227" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="348.5" y="128.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Запретить публикацию диспетчеру</text>
+  <polyline points="99,176 111,176" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="111" y="158" width="109" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="165.5" y="179.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Быстродействие</text>
+  <polyline points="220,176 235,176" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <rect x="235" y="158" width="227" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="348.5" y="179.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Не менее 95 % ответов за 3 с</text>
+</svg>

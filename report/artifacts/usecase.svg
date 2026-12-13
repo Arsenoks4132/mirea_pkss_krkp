@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="268pt" viewBox="0 0 464 268">
+  <rect x="101" y="2" width="262" height="264" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="232" y="22.23" fill="#172831" font-family="Times New Roman" font-size="13" text-anchor="middle" font-weight="bold">Геосервис выездной службы</text>
+  <ellipse cx="48.0" cy="72.0" rx="7.0" ry="7.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <polyline points="48,79 48,100 36,117" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="48,100 60,117" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="33,88 63,88" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <text x="48" y="136.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Диспетчер</text>
+  <ellipse cx="412.0" cy="156.0" rx="7.0" ry="7.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <polyline points="412,163 412,184 400,201" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="412,184 424,201" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="397,172 427,172" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <text x="412" y="220.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Руководитель</text>
+  <ellipse cx="232.0" cy="51.0" rx="111.0" ry="19.0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="232.0" y="54.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Рассчитать выезд</text>
+  <polyline points="63,88 121,51" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <ellipse cx="232.0" cy="99.0" rx="111.0" ry="19.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="232.0" y="102.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Открыть решение из журнала</text>
+  <polyline points="63,88 121,99" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <ellipse cx="232.0" cy="147.0" rx="111.0" ry="19.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="232.0" y="150.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Посмотреть действующие зоны</text>
+  <polyline points="63,88 121,147" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polyline points="397,172 343,147" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <ellipse cx="232.0" cy="195.0" rx="111.0" ry="19.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="232.0" y="198.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Проверить проект границ</text>
+  <polyline points="397,172 343,195" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <ellipse cx="232.0" cy="243.0" rx="111.0" ry="19.0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="232.0" y="246.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Опубликовать редакцию</text>
+  <polyline points="397,172 343,243" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+</svg>

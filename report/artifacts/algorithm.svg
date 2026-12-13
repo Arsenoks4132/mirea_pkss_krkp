@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="425pt" viewBox="0 0 464 425">
+  <rect x="45" y="2" width="154" height="26" rx="13" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="122.0" y="18.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Начало</text>
+  <polyline points="122,28 122,42" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,36.00 122,42 119.00,36.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="32" y="42" width="180" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="122.0" y="57.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Найти зоны, покрывающие</text>
+  <text x="122.0" y="70.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">точку объекта</text>
+  <polyline points="122,78 122,92" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,86.00 122,92 119.00,86.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polygon points="24 123.0 122.0 92 220 123.0 122.0 154" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="122.0" y="126.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Есть зоны?</text>
+  <text x="138" y="165.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Да</text>
+  <polyline points="220,123 303,123" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="297.00,120.00 303,123 297.00,126.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="244" y="116.58" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Нет</text>
+  <rect x="303" y="108" width="151" height="30" rx="15" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="378.5" y="126.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Вне зоны</text>
+  <polyline points="122,154 122,170" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,164.00 122,170 119.00,164.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="32" y="170" width="180" height="36" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="122.0" y="185.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Запросить путь от каждой</text>
+  <text x="122.0" y="198.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">подходящей базы</text>
+  <polyline points="122,206 122,220" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,214.00 122,220 119.00,214.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polygon points="24 251.0 122.0 220 220 251.0 122.0 282" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="122.0" y="248.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Все ответы</text>
+  <text x="122.0" y="261.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">определены?</text>
+  <text x="138" y="293.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Да</text>
+  <polyline points="220,251 303,251" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="297.00,248.00 303,251 297.00,254.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="244" y="244.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Нет</text>
+  <rect x="303" y="236" width="151" height="30" rx="15" stroke="#253d49" stroke-width="1" fill="#fcf3dc" />
+  <text x="378.5" y="254.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Сбой расчёта</text>
+  <polyline points="122,282 122,298" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,292.00 122,298 119.00,292.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polygon points="24 329.0 122.0 298 220 329.0 122.0 360" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="122.0" y="332.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Есть путь?</text>
+  <text x="138" y="371.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Да</text>
+  <polyline points="220,329 303,329" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="297.00,326.00 303,329 297.00,332.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="244" y="322.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Нет</text>
+  <rect x="303" y="314" width="151" height="30" rx="15" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="378.5" y="332.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Нет пути</text>
+  <polyline points="122,360 122,380" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="125.00,374.00 122,380 119.00,374.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="32" y="380" width="180" height="40" rx="0" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="122.0" y="397.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Выбрать минимум по паре</text>
+  <text x="122.0" y="410.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">(время, код зоны)</text>
+  <polyline points="212,400 303,400" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="297.00,397.00 303,400 297.00,403.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="303" y="385" width="151" height="30" rx="15" stroke="#253d49" stroke-width="1" fill="#e4f2ee" />
+  <text x="378.5" y="403.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Маршрут выбран</text>
+</svg>

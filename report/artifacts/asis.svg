@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="355pt" viewBox="0 0 464 355">
+  <rect x="2" y="2" width="460" height="90" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <rect x="2" y="2" width="460" height="24" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="232" y="18.06" fill="#172831" font-family="Times New Roman" font-size="12.5" text-anchor="middle" font-weight="bold">Руководитель  ·  Изменение территории</text>
+  <ellipse cx="23.0" cy="58.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <rect x="49" y="38.0" width="108" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="103.0" y="55.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Уточнить</text>
+  <text x="103.0" y="68.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">границы</text>
+  <rect x="176" y="38.0" width="108" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="230.0" y="55.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Исправить</text>
+  <text x="230.0" y="68.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">карту участков</text>
+  <rect x="303" y="38.0" width="112" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="359.0" y="55.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Разослать</text>
+  <text x="359.0" y="68.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">копии карты</text>
+  <ellipse cx="441.0" cy="58.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="2.7" fill="#ffffff" />
+  <polyline points="31,58 49,58" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="43.00,55.00 49,58 43.00,61.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="157,58 176,58" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="170.00,55.00 176,58 170.00,61.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="284,58 303,58" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="297.00,55.00 303,58 297.00,61.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="415,58 433,58" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="427.00,55.00 433,58 427.00,61.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="2" y="105" width="460" height="247" rx="0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <rect x="2" y="105" width="460" height="24" rx="0" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="232" y="121.06" fill="#172831" font-family="Times New Roman" font-size="12.5" text-anchor="middle" font-weight="bold">Диспетчер  ·  Обработка заявки</text>
+  <ellipse cx="23.0" cy="165.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <rect x="49" y="145.0" width="101" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="99.5" y="162.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Найти объект</text>
+  <text x="99.5" y="175.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">на карте</text>
+  <rect x="168" y="145.0" width="105" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="220.5" y="162.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Сверить точку</text>
+  <text x="220.5" y="175.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">с границами</text>
+  <polygon points="295 165.0 308.0 152 321 165.0 308.0 178" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <polyline points="304,161 312,169" stroke="#253d49" stroke-width="1.5" fill="none" stroke-linejoin="round" />
+  <polyline points="312,161 304,169" stroke="#253d49" stroke-width="1.5" fill="none" stroke-linejoin="round" />
+  <text x="308" y="142.24" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="middle" font-weight="normal">Есть участок?</text>
+  <rect x="346" y="145.0" width="82" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="387.0" y="162.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Сообщить</text>
+  <text x="387.0" y="175.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">об отказе</text>
+  <ellipse cx="449.0" cy="165.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="2.7" fill="#ffffff" />
+  <polyline points="31,165 49,165" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="43.00,162.00 49,165 43.00,168.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="150,165 168,165" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="162.00,162.00 168,165 162.00,168.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="273,165 295,165" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="289.00,162.00 295,165 289.00,168.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="321,165 346,165" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="340.00,162.00 346,165 340.00,168.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="428,165 441,165" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="435.00,162.00 441,165 435.00,168.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="334" y="158.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Нет</text>
+  <polyline points="308,178 308,221 282,221" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="288.00,224.00 282,221 288.00,218.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="321" y="201.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Да</text>
+  <rect x="156" y="201.0" width="126" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="219.0" y="218.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Выбрать базу</text>
+  <text x="219.0" y="231.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">по карте</text>
+  <polyline points="156,221 104,221" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="110.00,224.00 104,221 110.00,218.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="10" y="201.0" width="94" height="40" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="57.0" y="218.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Проверить</text>
+  <text x="57.0" y="231.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">проезд</text>
+  <polyline points="57,241 57,288 110,288" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="104.00,285.00 110,288 104.00,291.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <polygon points="110 288.0 123.0 275 136 288.0 123.0 301" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <polyline points="119,284 127,292" stroke="#253d49" stroke-width="1.5" fill="none" stroke-linejoin="round" />
+  <polyline points="127,284 119,292" stroke="#253d49" stroke-width="1.5" fill="none" stroke-linejoin="round" />
+  <text x="125" y="266.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="middle" font-weight="normal">Путь найден?</text>
+  <polyline points="136,288 172,288" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="166.00,285.00 172,288 166.00,291.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="153" y="280.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Да</text>
+  <rect x="172" y="272.0" width="128" height="32" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="236.0" y="285.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Передать путь</text>
+  <text x="236.0" y="298.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">инженеру</text>
+  <polyline points="300,288 336,288" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="330.00,285.00 336,288 330.00,291.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <ellipse cx="344.0" cy="288.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="2.7" fill="#ffffff" />
+  <polyline points="123,301 123,327 172,327" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="166.00,324.00 172,327 166.00,330.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="138" y="316.57" fill="#172831" font-family="Times New Roman" font-size="11" text-anchor="middle" font-weight="normal">Нет</text>
+  <rect x="172" y="313.0" width="128" height="28" rx="7" stroke="#253d49" stroke-width="1" fill="#ffffff" />
+  <text x="236.0" y="330.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Отложить выезд</text>
+  <polyline points="300,327 336,327" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="330.00,324.00 336,327 330.00,330.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <ellipse cx="344.0" cy="327.0" rx="8.0" ry="8.0" stroke="#253d49" stroke-width="2.7" fill="#ffffff" />
+</svg>

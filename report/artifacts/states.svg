@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="464pt" height="292pt" viewBox="0 0 464 292">
+  <ellipse cx="24.0" cy="38.0" rx="6.0" ry="6.0" stroke="#253d49" stroke-width="1" fill="#172831" />
+  <polyline points="30,38 58,38" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="52.00,35.00 58,38 52.00,41.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <rect x="58" y="18" width="127" height="40" rx="10" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="121.5" y="41.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Поиск зон</text>
+  <polyline points="185,38 313,38" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="307.00,35.00 313,38 307.00,41.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="249" y="29.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">[зон нет]</text>
+  <rect x="313" y="18" width="146" height="40" rx="10" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="386.0" y="41.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Вне зоны</text>
+  <polyline points="121,58 121,117" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="124.00,111.00 121,117 118.00,111.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="130" y="90.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="start" font-weight="normal">[есть зоны]</text>
+  <rect x="58" y="117" width="127" height="44" rx="10" stroke="#253d49" stroke-width="1" fill="#e7f2f7" />
+  <text x="121.5" y="142.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Расчёт путей</text>
+  <polyline points="185,139 313,139" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="307.00,136.00 313,139 307.00,142.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="249" y="123.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">[есть сбой]</text>
+  <rect x="313" y="119" width="146" height="40" rx="10" stroke="#253d49" stroke-width="1" fill="#fcf3dc" />
+  <text x="386.0" y="142.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Сбой расчёта</text>
+  <polyline points="121,161 121,243" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="124.00,237.00 121,243 118.00,237.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="129" y="189.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="start" font-weight="normal">[ответы полны,</text>
+  <text x="129" y="202.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="start" font-weight="normal">есть путь]</text>
+  <rect x="45" y="243" width="152" height="42" rx="10" stroke="#253d49" stroke-width="1" fill="#e4f2ee" />
+  <text x="121.0" y="267.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Маршрут выбран</text>
+  <polyline points="185,152 289,152 289,264 313,264" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
+  <polygon points="307.00,261.00 313,264 307.00,267.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
+  <text x="300" y="196.06" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="start" font-weight="normal">[ответы полны,</text>
+  <text x="300" y="209.74" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="start" font-weight="normal">путей нет]</text>
+  <rect x="313" y="243" width="146" height="42" rx="10" stroke="#253d49" stroke-width="1" fill="#f3f5f6" />
+  <text x="386.0" y="267.9" fill="#172831" font-family="Times New Roman" font-size="12" text-anchor="middle" font-weight="normal">Нет пути</text>
+</svg>
