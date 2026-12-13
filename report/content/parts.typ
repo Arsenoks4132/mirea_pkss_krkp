@@ -1,12 +1,16 @@
 #import "/base/const.typ": text-size, leading-one, indent, leading-one-and-a-half
 
-// Методичка требует центрировать заголовки и нумеровать иллюстрации по разделам.
+// ГОСТ 7.32–2017, пп. 6.2.1 и 6.2.3. Центрируем только структурные элементы.
 #let head(title, level: 1, num: false, contents: true) = {
   if level == 1 { pagebreak(weak: true) }
   show heading: it => {
+    let structural = level == 1 and not num
     set par(first-line-indent: 0pt, leading: leading-one, justify: false)
+    set text(weight: "bold", size: text-size.default, hyphenate: false)
     block(width: 100%, sticky: true, breakable: false, above: if level == 1 {0pt} else {10pt}, below: 10pt)[
-      #align(center)[#text(weight: "bold", size: text-size.default)[#if num { context counter(heading).display("1.1") + h(.38em) }#it.body]]
+      #align(if structural { center } else { left })[
+        #if not structural { h(indent) }#if num { context counter(heading).display("1.1") + h(.38em) }#it.body
+      ]
     ]
   }
   heading(level: level, outlined: contents, numbering: if num {"1.1"} else {none}, title)
@@ -19,9 +23,9 @@
 }
 #let endnote(title) = head(title, level: 2)
 
-#let diagrams(part) = (name, cap) => {
+#let diagrams(part, ext: "svg") = (name, cap) => {
   figure(
-    image("../artifacts/"+name+".svg",width:100%),
+    image("../artifacts/" + name + "." + ext, width: 100%),
     numbering: n => str(part)+"."+str(n),
     caption: cap,
   )
