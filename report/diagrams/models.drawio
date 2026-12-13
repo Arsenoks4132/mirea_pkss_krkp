@@ -1868,21 +1868,6 @@
         <mxCell id="87" value="" style="ellipse;fillColor=#ffffff;strokeColor=#253d49;strokeWidth=1;dashed=0;" vertex="1" parent="1">
           <mxGeometry x="357.4" y="381.4" width="7.2" height="7.2" as="geometry" />
         </mxCell>
-        <mxCell id="88" value="Обозначения" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=12.5;fontStyle=1;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="9" y="384.875" width="83.75" height="14.249999999999998" as="geometry" />
-        </mxCell>
-        <mxCell id="89" value="PK – первичный ключ" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=12;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="9" y="406.16" width="136.23999999999998" height="13.68" as="geometry" />
-        </mxCell>
-        <mxCell id="90" value="FK – внешний ключ" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=12;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="9" y="424.16" width="122.32" height="13.68" as="geometry" />
-        </mxCell>
-        <mxCell id="91" value="Номер – номер редакции зон" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=12;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="9" y="448.16" width="184.95999999999998" height="13.68" as="geometry" />
-        </mxCell>
-        <mxCell id="92" value="Код – код зоны в этой редакции" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=12;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="9" y="467.16" width="212.79999999999998" height="13.68" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -2145,36 +2130,6 @@
         </mxCell>
         <mxCell id="61" value="" style="ellipse;fillColor=#253d49;strokeColor=#253d49;strokeWidth=1;dashed=0;" vertex="1" parent="1">
           <mxGeometry x="357.6" y="354.6" width="4.8" height="4.8" as="geometry" />
-        </mxCell>
-        <mxCell id="62" style="edgeStyle=none;rounded=0;html=0;strokeColor=#253d49;strokeWidth=1.05;dashed=1;startArrow=none;endArrow=block;endFill=0;endSize=6;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="12" y="65" as="sourcePoint" />
-            <mxPoint x="41" y="65" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="63" value="Реализация" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=11.5;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="51" y="58.445" width="70.69999999999999" height="13.11" as="geometry" />
-        </mxCell>
-        <mxCell id="64" style="edgeStyle=none;rounded=0;html=0;strokeColor=#253d49;strokeWidth=1.05;dashed=0;startArrow=none;endArrow=open;endFill=0;endSize=6;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="12" y="91" as="sourcePoint" />
-            <mxPoint x="41" y="91" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="65" value="Обслуживание" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=11.5;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="51" y="84.445" width="84.03999999999999" height="13.11" as="geometry" />
-        </mxCell>
-        <mxCell id="66" style="edgeStyle=none;rounded=0;html=0;strokeColor=#253d49;strokeWidth=1.05;dashed=0;startArrow=none;endArrow=block;endFill=1;endSize=6;" edge="1" parent="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="12" y="117" as="sourcePoint" />
-            <mxPoint x="41" y="117" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="67" value="" style="ellipse;fillColor=#253d49;strokeColor=#253d49;strokeWidth=1;dashed=0;" vertex="1" parent="1">
-          <mxGeometry x="9.6" y="114.6" width="4.8" height="4.8" as="geometry" />
-        </mxCell>
-        <mxCell id="68" value="Назначение" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;fontFamily=Times New Roman;fontSize=11.5;fontStyle=0;fontColor=#172831;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="51" y="110.445" width="70.69999999999999" height="13.11" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

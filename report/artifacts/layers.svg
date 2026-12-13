@@ -70,14 +70,4 @@
   <polyline points="360,357 360,333" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
   <polygon points="357.00,339.00 360,333 363.00,339.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
   <ellipse cx="360.0" cy="357.0" rx="2.4" ry="2.4" stroke="#253d49" stroke-width="1" fill="#253d49" />
-  <polyline points="12,65 41,65" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-dasharray="5 3" />
-  <polygon points="32.00,60.50 41,65 32.00,69.50" stroke="#253d49" fill="#ffffff" stroke-width="1" stroke-linejoin="round" />
-  <text x="51" y="68.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="normal">Реализация</text>
-  <polyline points="12,91 41,91" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
-  <polyline points="35.00,88.00 41,91 35.00,94.00" stroke="#253d49" fill="none" stroke-width="1" stroke-linejoin="round" />
-  <text x="51" y="94.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="normal">Обслуживание</text>
-  <polyline points="12,117 41,117" stroke="#253d49" stroke-width="1.05" fill="none" stroke-linejoin="round" />
-  <polygon points="35.00,114.00 41,117 35.00,120.00" stroke="#253d49" fill="#253d49" stroke-width="1" stroke-linejoin="round" />
-  <ellipse cx="12.0" cy="117.0" rx="2.4" ry="2.4" stroke="#253d49" stroke-width="1" fill="#253d49" />
-  <text x="51" y="120.74" fill="#172831" font-family="Times New Roman" font-size="11.5" text-anchor="start" font-weight="normal">Назначение</text>
 </svg>
